@@ -8,6 +8,14 @@ const Blog = ({blogs,addBookmarks,readingTime}) => {
             <img className='w-full' src={cover} alt="Cover picture is coming" />
             <div className='md:flex justify-between items-center'>
                 <div className='flex space-x-4'>
+                    <img className='w-14' src={author_img} alt="" />
+                    <div>
+                    <h2 className='text-2xl font-bold'>{author}</h2>
+                    <p>{posted_date}</p>
+                    </div>
+                    </div>
+                <div className='flex items-center space-x-2'>
+            </div>
         </div>
     );
 };
