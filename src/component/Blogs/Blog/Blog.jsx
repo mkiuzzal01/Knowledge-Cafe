@@ -15,7 +15,14 @@ const Blog = ({blogs,addBookmarks,readingTime}) => {
                     </div>
                     </div>
                 <div className='flex items-center space-x-2'>
+                    <p> {reading_time} min read</p>
+                    <button
+                    onClick={()=>addBookmarks(blogs)}
+                    className='text-3xl'
+                    ><CiBookmark /></button>
+                </div>
             </div>
+            <div>
         </div>
     );
 };
