@@ -23,6 +23,12 @@ const Blog = ({blogs,addBookmarks,readingTime}) => {
                 </div>
             </div>
             <div>
+                <h1 className='text-4xl font-bold'>{title}</h1>
+                {
+                    hashtags.map((hash,idx)=><span key={idx} ><a href="">#{hash}</a></span>)
+                }
+                <div>
+            </div>
         </div>
     );
 };
