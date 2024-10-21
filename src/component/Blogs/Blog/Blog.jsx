@@ -28,9 +28,9 @@ const Blog = ({blogs,addBookmarks,readingTime}) => {
                     hashtags.map((hash,idx)=><span key={idx} ><a href="">#{hash}</a></span>)
                 }
                 <div>
+                <button onClick={()=> readingTime(reading_time)} className='text-red-500 underline'>Mark as read</button>
+                </div>
             </div>
         </div>
     );
 };
-
-export default Blog;
