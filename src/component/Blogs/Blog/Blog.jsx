@@ -34,3 +34,10 @@ const Blog = ({blogs,addBookmarks,readingTime}) => {
         </div>
     );
 };
+
+Blog.propTypes = {
+    blogs:PropTypes.object.isRequired,
+    addBookmarks:PropTypes.func.isRequired,
+    readingTime:PropTypes.func.isRequired
+}
+export default Blog;
