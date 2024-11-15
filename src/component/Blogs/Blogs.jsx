@@ -11,7 +11,15 @@ const Blogs = ({addBookmarks,readingTime}) => {
         .then(data=> setBlogs(data))
     },[])
     return (
-    return <div className="md:w-2/3"></div>;
-};
-
-export default Blogs;
+        <div className="md:w-2/3">
+            {
+            blogs.map(blogs=>
+            <Blog
+                key={blogs.id}
+                blogs={blogs}
+                addBookmarks={addBookmarks}
+                readingTime={readingTime}
+                ></Blog>)
+            }
+        </div>
+    );
