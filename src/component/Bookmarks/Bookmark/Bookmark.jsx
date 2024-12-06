@@ -9,3 +9,9 @@ const Bookmark = ({bookmarks}) => {
         </div>
     );
 };
+
+Bookmark.propTypes = {
+    bookmarks:PropTypes.object.isRequired
+};
+
+export default Bookmark;
