@@ -1,0 +1,14 @@
+import PropTypes from 'prop-types';
+import Bookmark from './Bookmark/Bookmark';
+
+const Bookmarks = ({bookmarks,reading}) => {
+    return (
+        <div className='bg-slate-400 md:w-1/3 ms-3 p-5 rounded-md'>
+            <div className='bg-slate-200 p-5 rounded-md text-center'>
+                <h1 className='text-2xl font-bold text-purple-800'>Spent time on read : {reading}</h1>
+            </div>
+        </div>
+    );
+};
+
+export default Bookmarks;
