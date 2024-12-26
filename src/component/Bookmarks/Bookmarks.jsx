@@ -7,6 +7,11 @@ const Bookmarks = ({bookmarks,reading}) => {
             <div className='bg-slate-200 p-5 rounded-md text-center'>
                 <h1 className='text-2xl font-bold text-purple-800'>Spent time on read : {reading}</h1>
             </div>
+            <div>
+            <h1 className='text-2xl font-bold text-white my-4'>Bookmarked Blogs: {bookmarks.length}</h1>
+            <div>
+                {
+        </div>
         </div>
     );
 };
