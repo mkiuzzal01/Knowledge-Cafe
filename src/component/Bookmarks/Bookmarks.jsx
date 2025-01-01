@@ -11,9 +11,9 @@ const Bookmarks = ({bookmarks,reading}) => {
             <h1 className='text-2xl font-bold text-white my-4'>Bookmarked Blogs: {bookmarks.length}</h1>
             <div>
                 {
+                    bookmarks.map(bookmarks=> <Bookmark key={bookmarks.id}  bookmarks= {bookmarks} ></Bookmark>)
+                }
+            </div>
         </div>
         </div>
     );
-};
-
-export default Bookmarks;
