@@ -17,3 +17,11 @@ const Bookmarks = ({bookmarks,reading}) => {
         </div>
         </div>
     );
+};
+
+Bookmarks.propTypes = {
+    bookmarks:PropTypes.array,
+    reading:PropTypes.number
+};
+
+export default Bookmarks;
