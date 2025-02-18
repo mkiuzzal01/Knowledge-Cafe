@@ -12,6 +12,12 @@ function App() {
     const newBookmarks = [...bookmarks, blogs];
     setBookmarks(newBookmarks);
   }
+  const readingTime = time =>{
+    const newReadingTime = time + reading;
+    console.log(newReadingTime)
+    setReadingTime(newReadingTime);
+  }
+  return (
   return (
     <>
      <Header></Header>
