@@ -18,9 +18,11 @@ function App() {
     setReadingTime(newReadingTime);
   }
   return (
-  return (
     <>
-     <Header></Header>
+     <Header></Header> 
+     <div className='flex mt-5 '>
+     <Blogs addBookmarks = {addBookmarks} readingTime={readingTime}></Blogs>
+     </div>
     </>
   )
 }
