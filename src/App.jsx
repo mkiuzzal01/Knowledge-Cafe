@@ -22,6 +22,7 @@ function App() {
      <Header></Header> 
      <div className='flex mt-5 '>
      <Blogs addBookmarks = {addBookmarks} readingTime={readingTime}></Blogs>
+     <Bookmarks bookmarks={bookmarks} reading={reading}></Bookmarks>
      </div>
     </>
   )
