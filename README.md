@@ -14,3 +14,9 @@ A React and Tailwind CSS tech blog reader allowing users to bookmark articles an
 
 ## Tech Stack
 - React 18, Vite, Tailwind CSS, PropTypes, React Icons
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
